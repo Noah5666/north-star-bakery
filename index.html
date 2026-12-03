@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Fresh Bread &amp; Pastries</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header with logo and site title, repeated on every page -->
+  <header>
+    <img src="Bakery_c/bakery-logo_c.png" alt="North Star Bakery logo" width="120">
+    <h1>North Star Bakery</h1>
+    <p>Fresh bread, pastries, and cakes baked by hand every morning on Cedar Street.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact &amp; Pre-Orders</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Welcome</h2>
+      <p>
+        North Star Bakery is a small neighborhood bakery, and we like to keep it
+        that way. Everything in our case was mixed, shaped, and baked here
+        overnight by people who live a few blocks away. Stop in before work, or
+        send us a pre-order and we will have it warm and waiting for you.
+      </p>
+      <p>Here is a short welcome message from Rosa, our head baker:</p>
+      <audio controls>
+        <source src="Bakery_c/bakery-welcome_c.mp3" type="audio/mpeg">
+        Your browser does not support the audio element. You can download our
+        welcome message here: <a href="Bakery_c/bakery-welcome_c.mp3">bakery-welcome_c.mp3</a>.
+      </audio>
+    </section>
+
+    <section>
+      <h2>What We're Known For</h2>
+      <ul>
+        <li>Slow-fermented sourdough with a dark, crackly crust</li>
+        <li>Butter croissants and morning buns made fresh daily</li>
+        <li>Custom sheet and layer cakes for birthdays and events</li>
+        <li>A warm corner where regulars get called by name</li>
+      </ul>
+    </section>
+
+    <!-- Responsive featured image: large version on wide screens, small on phones -->
+    <section>
+      <h2>Featured Item of the Week</h2>
+      <picture>
+        <source media="(min-width: 800px)" srcset="Bakery_c/bakery-feature-large_c.png">
+        <img src="Bakery_c/bakery-feature-small_c.png"
+             alt="A marble counter at North Star Bakery holding a display of croissants, muffins, and sliced loaves"
+             width="700">
+      </picture>
+      <p>
+        This week's feature is our Honey Walnut Loaf, sweetened lightly with
+        local honey and packed with toasted walnuts. It sells out most
+        Saturdays by 10:00 a.m., so we recommend a pre-order on our
+        <a href="contact.html">contact page</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Hours &amp; Location</h2>
+      <p>We are at the corner of Cedar Street and 4th, across from the bus stop.</p>
+      <ul>
+        <li>Monday - Friday: 6:30 a.m. - 2:00 p.m.</li>
+        <li>Saturday - Sunday: 7:00 a.m. - 3:00 p.m.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      North Star Bakery | 412 Cedar Street | hello@northstarbakery.example | (555) 013-4477
+    </p>
+    <p>Copyright 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>

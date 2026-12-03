@@ -1,0 +1,263 @@
+/* North Star Bakery - styles.css
+   Touchstone 3: visual design system + responsive layout.
+   Palette: cream #FBF2E3, brown #4A2A17, rust #B4531D, white #FFFFFF
+   Fonts: Georgia (headings), Arial (body) */
+
+:root {
+  --cream: #FBF2E3;
+  --brown: #4A2A17;
+  --rust: #B4531D;
+  --white: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cream);
+  color: var(--brown);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: var(--brown);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+h2 {
+  font-size: 1.5rem;
+  border-bottom: 3px solid var(--rust);
+  padding-bottom: 0.3rem;
+  margin-top: 0;
+}
+
+h3 {
+  font-size: 1.15rem;
+  color: var(--rust);
+}
+
+a {
+  color: var(--rust);
+}
+
+img, audio, video, picture {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Header: stacked on phones, side-by-side on wider screens */
+header {
+  background-color: var(--brown);
+  color: var(--cream);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.5rem;
+}
+
+header h1 {
+  color: var(--cream);
+}
+
+header p {
+  margin: 0;
+}
+
+/* Main navigation: stacked links on mobile, row on desktop */
+nav {
+  background-color: var(--rust);
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+nav li {
+  border-bottom: 1px solid var(--cream);
+}
+
+nav a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: var(--cream);
+  text-decoration: none;
+  text-align: center;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--brown);
+}
+
+main {
+  padding: 1rem;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+section {
+  background-color: var(--white);
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-radius: 6px;
+}
+
+figure {
+  margin: 1rem 0;
+  background-color: var(--cream);
+  padding: 0.75rem;
+}
+
+figcaption {
+  font-style: italic;
+  font-size: 0.9rem;
+  padding-top: 0.5rem;
+}
+
+/* Products page: sections become cards on larger screens */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  padding: 0;
+}
+
+.cards > section {
+  flex: 1 1 100%;
+  margin-bottom: 0;
+}
+
+/* Contact form: fieldsets sit side by side when there is room */
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+fieldset {
+  flex: 1 1 100%;
+  border: 2px solid var(--rust);
+  border-radius: 6px;
+  background-color: var(--cream);
+}
+
+legend {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  color: var(--rust);
+  padding: 0 0.5rem;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 0.75rem;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border: 1px solid var(--brown);
+  border-radius: 4px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button[type="submit"] {
+  margin-top: 1rem;
+  background-color: var(--rust);
+  color: var(--white);
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--brown);
+}
+
+/* Footer with the second copy of the nav */
+footer {
+  background-color: var(--brown);
+  color: var(--cream);
+  padding: 1rem;
+  text-align: center;
+}
+
+footer nav {
+  background-color: transparent;
+}
+
+footer nav ul {
+  flex-direction: column;
+}
+
+footer nav li {
+  border: none;
+}
+
+footer a {
+  color: var(--cream);
+}
+
+/* Tablet and desktop: one media query reflows the layout */
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    gap: 1.25rem;
+    padding: 1.25rem 2rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    justify-content: flex-start;
+    max-width: 64rem;
+    margin: 0 auto;
+  }
+
+  nav li {
+    border-bottom: none;
+    border-right: 1px solid var(--cream);
+  }
+
+  main {
+    padding: 1.5rem 2rem;
+  }
+
+  .cards > section {
+    flex: 1 1 18rem;
+  }
+
+  .cards > section:last-child {
+    flex-basis: 100%;
+  }
+
+  fieldset {
+    flex: 1 1 22rem;
+  }
+
+  footer nav ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+}
